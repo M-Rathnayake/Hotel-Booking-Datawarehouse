@@ -1,0 +1,116 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\SLIIT\\3 yr sem 2\\DWBI\\Assignment\\DWBI_Assignment_2_Answer_IT23354692\\CubeProject_IT23354692\\DWBI-HotelBookingCube\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D6E93AEA-5FC5-F7EA-3ADE-AA368ECCA5E3}|DWBI-HotelBookingCube.dwproj|D:\\SLIIT\\3 yr sem 2\\DWBI\\Assignment\\DWBI_Assignment_2_Answer_IT23354692\\CubeProject_IT23354692\\DWBI-HotelBookingCube\\Dim Market Segment.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{D6E93AEA-5FC5-F7EA-3ADE-AA368ECCA5E3}|DWBI-HotelBookingCube.dwproj|solutionrelative:Dim Market Segment.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6E93AEA-5FC5-F7EA-3ADE-AA368ECCA5E3}|DWBI-HotelBookingCube.dwproj|D:\\SLIIT\\3 yr sem 2\\DWBI\\Assignment\\DWBI_Assignment_2_Answer_IT23354692\\CubeProject_IT23354692\\DWBI-HotelBookingCube\\Hotel Booking DW_Views.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{D6E93AEA-5FC5-F7EA-3ADE-AA368ECCA5E3}|DWBI-HotelBookingCube.dwproj|solutionrelative:Hotel Booking DW_Views.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6E93AEA-5FC5-F7EA-3ADE-AA368ECCA5E3}|DWBI-HotelBookingCube.dwproj|D:\\SLIIT\\3 yr sem 2\\DWBI\\Assignment\\DWBI_Assignment_2_Answer_IT23354692\\CubeProject_IT23354692\\DWBI-HotelBookingCube\\Dim Customer.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{D6E93AEA-5FC5-F7EA-3ADE-AA368ECCA5E3}|DWBI-HotelBookingCube.dwproj|solutionrelative:Dim Customer.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6E93AEA-5FC5-F7EA-3ADE-AA368ECCA5E3}|DWBI-HotelBookingCube.dwproj|D:\\SLIIT\\3 yr sem 2\\DWBI\\Assignment\\DWBI_Assignment_2_Answer_IT23354692\\CubeProject_IT23354692\\DWBI-HotelBookingCube\\Dim Date.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{D6E93AEA-5FC5-F7EA-3ADE-AA368ECCA5E3}|DWBI-HotelBookingCube.dwproj|solutionrelative:Dim Date.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6E93AEA-5FC5-F7EA-3ADE-AA368ECCA5E3}|DWBI-HotelBookingCube.dwproj|D:\\SLIIT\\3 yr sem 2\\DWBI\\Assignment\\DWBI_Assignment_2_Answer_IT23354692\\CubeProject_IT23354692\\DWBI-HotelBookingCube\\Dim Booking Status.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{D6E93AEA-5FC5-F7EA-3ADE-AA368ECCA5E3}|DWBI-HotelBookingCube.dwproj|solutionrelative:Dim Booking Status.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6E93AEA-5FC5-F7EA-3ADE-AA368ECCA5E3}|DWBI-HotelBookingCube.dwproj|D:\\SLIIT\\3 yr sem 2\\DWBI\\Assignment\\DWBI_Assignment_2_Answer_IT23354692\\CubeProject_IT23354692\\DWBI-HotelBookingCube\\Dim Room.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{D6E93AEA-5FC5-F7EA-3ADE-AA368ECCA5E3}|DWBI-HotelBookingCube.dwproj|solutionrelative:Dim Room.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dim Market Segment.dim [Design]",
+              "DocumentMoniker": "D:\\SLIIT\\3 yr sem 2\\DWBI\\Assignment\\DWBI_Assignment_2_Answer_IT23354692\\CubeProject_IT23354692\\DWBI-HotelBookingCube\\Dim Market Segment.dim",
+              "RelativeDocumentMoniker": "Dim Market Segment.dim",
+              "ToolTip": "D:\\SLIIT\\3 yr sem 2\\DWBI\\Assignment\\DWBI_Assignment_2_Answer_IT23354692\\CubeProject_IT23354692\\DWBI-HotelBookingCube\\Dim Market Segment.dim [Design]",
+              "RelativeToolTip": "Dim Market Segment.dim [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-03T07:46:33.21Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Dim Booking Status.dim [Design]",
+              "DocumentMoniker": "D:\\SLIIT\\3 yr sem 2\\DWBI\\Assignment\\DWBI_Assignment_2_Answer_IT23354692\\CubeProject_IT23354692\\DWBI-HotelBookingCube\\Dim Booking Status.dim",
+              "RelativeDocumentMoniker": "Dim Booking Status.dim",
+              "ToolTip": "D:\\SLIIT\\3 yr sem 2\\DWBI\\Assignment\\DWBI_Assignment_2_Answer_IT23354692\\CubeProject_IT23354692\\DWBI-HotelBookingCube\\Dim Booking Status.dim [Design]",
+              "RelativeToolTip": "Dim Booking Status.dim [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-03T07:45:24.982Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dim Customer.dim [Design]",
+              "DocumentMoniker": "D:\\SLIIT\\3 yr sem 2\\DWBI\\Assignment\\DWBI_Assignment_2_Answer_IT23354692\\CubeProject_IT23354692\\DWBI-HotelBookingCube\\Dim Customer.dim",
+              "RelativeDocumentMoniker": "Dim Customer.dim",
+              "ToolTip": "D:\\SLIIT\\3 yr sem 2\\DWBI\\Assignment\\DWBI_Assignment_2_Answer_IT23354692\\CubeProject_IT23354692\\DWBI-HotelBookingCube\\Dim Customer.dim [Design]",
+              "RelativeToolTip": "Dim Customer.dim [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-03T07:43:44.994Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Dim Date.dim [Design]",
+              "DocumentMoniker": "D:\\SLIIT\\3 yr sem 2\\DWBI\\Assignment\\DWBI_Assignment_2_Answer_IT23354692\\CubeProject_IT23354692\\DWBI-HotelBookingCube\\Dim Date.dim",
+              "RelativeDocumentMoniker": "Dim Date.dim",
+              "ToolTip": "D:\\SLIIT\\3 yr sem 2\\DWBI\\Assignment\\DWBI_Assignment_2_Answer_IT23354692\\CubeProject_IT23354692\\DWBI-HotelBookingCube\\Dim Date.dim [Design]",
+              "RelativeToolTip": "Dim Date.dim [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-03T07:42:56.278Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Dim Room.dim [Design]",
+              "DocumentMoniker": "D:\\SLIIT\\3 yr sem 2\\DWBI\\Assignment\\DWBI_Assignment_2_Answer_IT23354692\\CubeProject_IT23354692\\DWBI-HotelBookingCube\\Dim Room.dim",
+              "RelativeDocumentMoniker": "Dim Room.dim",
+              "ToolTip": "D:\\SLIIT\\3 yr sem 2\\DWBI\\Assignment\\DWBI_Assignment_2_Answer_IT23354692\\CubeProject_IT23354692\\DWBI-HotelBookingCube\\Dim Room.dim [Design]",
+              "RelativeToolTip": "Dim Room.dim [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-03T07:42:30.686Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Hotel Booking DW_Views.cube [Design]",
+              "DocumentMoniker": "D:\\SLIIT\\3 yr sem 2\\DWBI\\Assignment\\DWBI_Assignment_2_Answer_IT23354692\\CubeProject_IT23354692\\DWBI-HotelBookingCube\\Hotel Booking DW_Views.cube",
+              "RelativeDocumentMoniker": "Hotel Booking DW_Views.cube",
+              "ToolTip": "D:\\SLIIT\\3 yr sem 2\\DWBI\\Assignment\\DWBI_Assignment_2_Answer_IT23354692\\CubeProject_IT23354692\\DWBI-HotelBookingCube\\Hotel Booking DW_Views.cube [Design]",
+              "RelativeToolTip": "Hotel Booking DW_Views.cube [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-03T07:42:20.112Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
