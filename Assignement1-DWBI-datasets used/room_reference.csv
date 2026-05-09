@@ -1,0 +1,11 @@
+RoomType,RoomName,RoomCategory,RoomClass,Capacity,Description
+A,Standard Room,Standard,Economy,2,Basic room with essential amenities
+B,Superior Room,Superior,Standard,2,Enhanced room with better views
+C,Deluxe Room,Deluxe,Premium,2,Premium room with upgraded amenities
+D,Family Room,Family,Premium,4,Spacious room for families
+E,Suite,Suite,Luxury,2,Separate living and sleeping areas
+F,Executive Suite,Suite,Luxury,3,Premium suite with workspace
+G,Presidential Suite,Suite,Luxury,4,Ultimate luxury with premium amenities
+H,Villa,Villa,Luxury,6,Private villa with exclusive facilities
+I,Standard Plus,Standard,Economy,2,Standard room with slightly better amenities
+L,Luxury Room,Luxury,Luxury,2,Premium luxury room with exclusive services

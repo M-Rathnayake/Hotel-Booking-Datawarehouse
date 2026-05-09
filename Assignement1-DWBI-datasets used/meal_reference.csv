@@ -1,0 +1,14 @@
+MealCode,MealName,MealCategory,Description,IncludesBreakfast,IncludesLunch,IncludesDinner,IncludesSnacks,BreakfastType,MealPlanType
+BB,Bed and Breakfast,Standard,Includes overnight accommodation and continental or buffet breakfast only,Yes,No,No,No,Continental Buffet,Partial
+HB,Half Board,Standard,Includes overnight accommodation breakfast and one main meal usually dinner,Yes,No,Yes,No,Buffet,Partial
+FB,Full Board,Standard,Includes overnight accommodation breakfast lunch and dinner,Yes,Yes,Yes,No,Buffet,Full
+SC,Self Catering,Self-Catering,Accommodation only with kitchenette facilities meals not included,No,No,No,No,None,None
+CP,Continental Plan,Standard,Includes accommodation and continental breakfast,Yes,No,No,No,Continental,Partial
+AP,American Plan,Standard,Includes accommodation and three meals daily,Yes,Yes,Yes,No,Full American,Full
+MAP,Modified American Plan,Standard,Includes accommodation breakfast and dinner,Yes,No,Yes,No,Buffet,Partial
+EP,European Plan,Self-Catering,Accommodation only no meals included,No,No,No,No,None,None
+RO,Room Only,Self-Catering,Accommodation only no meals or beverages included,No,No,No,No,None,None
+AI,All Inclusive,Luxury,Includes accommodation all meals snacks and beverages,Yes,Yes,Yes,Yes,Buffet a la carte,Full
+UAI,Ultra All Inclusive,Luxury,Includes premium accommodation gourmet meals and premium beverages,Yes,Yes,Yes,Yes,Gourmet,Full
+BR,Breakfast Only,Standard,Accommodation with breakfast service only,Yes,No,No,No,Buffet A la carte,Partial
+Undefined,Not Specified,Unknown,Meal plan not specified in source data,No,No,No,No,None,None

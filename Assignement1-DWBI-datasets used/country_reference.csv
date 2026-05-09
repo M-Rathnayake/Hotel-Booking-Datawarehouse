@@ -1,0 +1,83 @@
+CountryCode,CountryName,Continent,Region,SubRegion,CurrencyCode,CurrencyName,Language,Population,Area,PhoneCode,TLD,CapitalCity
+PRT,Portugal,Europe,Southern Europe,Iberian Peninsula,EUR,Euro,Portuguese,10276000,92090,+351,.pt,Lisbon
+ITA,Italy,Europe,Southern Europe,Mediterranean,EUR,Euro,Italian,60360000,301340,+39,.it,Rome
+FRA,France,Europe,Western Europe,Western Europe,EUR,Euro,French,67390000,551695,+33,.fr,Paris
+ESP,Spain,Europe,Southern Europe,Iberian Peninsula,EUR,Euro,Spanish,47350000,505992,+34,.es,Madrid
+GBR,United Kingdom,Europe,Northern Europe,British Isles,GBP,British Pound,English,67880000,243610,+44,.uk,London
+DEU,Germany,Europe,Western Europe,Western Europe,EUR,Euro,German,83200000,357114,+49,.de,Berlin
+NLD,Netherlands,Europe,Western Europe,Western Europe,EUR,Euro,Dutch,17400000,41543,+31,.nl,Amsterdam
+BEL,Belgium,Europe,Western Europe,Western Europe,EUR,Euro,Dutch/French,11590000,30528,+32,.be,Brussels
+AUT,Austria,Europe,Western Europe,Central Europe,EUR,Euro,German,9006000,83879,+43,.at,Vienna
+CHE,Switzerland,Europe,Western Europe,Central Europe,CHF,Swiss Franc,German/French/Italian,8655000,41284,+41,.ch,Bern
+USA,United States,North America,Northern America,North America,USD,US Dollar,English,331900000,9833520,+1,.us,Washington D.C.
+BRA,Brazil,South America,South America,South America,BRL,Brazilian Real,Portuguese,213000000,8515767,+55,.br,Brasília
+CHN,China,Asia,Eastern Asia,China,CNY,Chinese Yuan,Mandarin,1412000000,9596961,+86,.cn,Beijing
+JPN,Japan,Asia,Eastern Asia,East Asia,JPY,Japanese Yen,Japanese,125800000,377975,+81,.jp,Tokyo
+RUS,Russia,Europe/Asia,Eastern Europe,Eastern Europe,RUB,Russian Ruble,Russian,145900000,17098242,+7,.ru,Moscow
+MAR,Morocco,Africa,Northern Africa,Maghreb,MAD,Moroccan Dirham,Arabic/Berber,36900000,446550,+212,.ma,Rabat
+TUN,Tunisia,Africa,Northern Africa,Maghreb,TND,Tunisian Dinar,Arabic,11820000,163610,+216,.tn,Tunis
+AGO,Angola,Africa,Central Africa,Sub-Saharan Africa,AOA,Angolan Kwanza,Portuguese,32870000,1246700,+244,.ao,Luanda
+ISR,Israel,Asia,Western Asia,Middle East,ILS,Israeli New Shekel,Hebrew/Arabic,9210000,20770,+972,.il,Jerusalem
+ARE,United Arab Emirates,Asia,Western Asia,Arabian Peninsula,AED,UAE Dirham,Arabic,9890000,83600,+971,.ae,Abu Dhabi
+SAU,Saudi Arabia,Asia,Western Asia,Arabian Peninsula,SAR,Saudi Riyal,Arabic,34810000,2149690,+966,.sa,Riyadh
+IND,India,Asia,Southern Asia,Indian Subcontinent,INR,Indian Rupee,Hindi/English,1380000000,3287263,+91,.in,New Delhi
+KOR,South Korea,Asia,Eastern Asia,Korean Peninsula,KRW,South Korean Won,Korean,51780000,100210,+82,.kr,Seoul
+POL,Poland,Europe,Eastern Europe,Central Europe,PLN,Polish Zloty,Polish,37840000,312679,+48,.pl,Warsaw
+CZE,Czech Republic,Europe,Eastern Europe,Central Europe,CZK,Czech Koruna,Czech,10700000,78866,+420,.cz,Prague
+HUN,Hungary,Europe,Eastern Europe,Central Europe,HUF,Hungarian Forint,Hungarian,9660000,93028,+36,.hu,Budapest
+IRL,Ireland,Europe,Northern Europe,British Isles,EUR,Euro,English/Irish,4970000,70273,+353,.ie,Dublin
+FIN,Finland,Europe,Northern Europe,Nordic Countries,EUR,Euro,Finnish,5520000,338145,+358,.fi,Helsinki
+SWE,Sweden,Europe,Northern Europe,Nordic Countries,SEK,Swedish Krona,Swedish,10350000,450295,+46,.se,Stockholm
+NOR,Norway,Europe,Northern Europe,Nordic Countries,NOK,Norwegian Krone,Norwegian,5370000,385207,+47,.no,Oslo
+DNK,Denmark,Europe,Northern Europe,Nordic Countries,DKK,Danish Krone,Danish,5830000,43094,+45,.dk,Copenhagen
+CAN,Canada,North America,Northern America,North America,CAD,Canadian Dollar,English/French,38000000,9984670,+1,.ca,Ottawa
+AUS,Australia,Oceania,Australia and New Zealand,Oceania,AUD,Australian Dollar,English,25700000,7692024,+61,.au,Canberra
+NZL,New Zealand,Oceania,Australia and New Zealand,Oceania,NZD,New Zealand Dollar,English,4820000,268838,+64,.nz,Wellington
+ZAF,South Africa,Africa,Southern Africa,Sub-Saharan Africa,ZAR,South African Rand,Afrikaans/English,59300000,1221037,+27,.za,Pretoria
+NGA,Nigeria,Africa,Western Africa,Sub-Saharan Africa,NGN,Nigerian Naira,English,206000000,923768,+234,.ng,Abuja
+MEX,Mexico,North America,Central America,North America,MXN,Mexican Peso,Spanish,128900000,1964375,+52,.mx,Mexico City
+ARG,Argentina,South America,South America,South America,ARS,Argentine Peso,Spanish,45100000,2780400,+54,.ar,Buenos Aires
+TUR,Turkey,Asia,Western Asia,Anatolia,TRY,Turkish Lira,Turkish,84300000,783562,+90,.tr,Ankara
+EGY,Egypt,Africa,Northern Africa,Nile Valley,EGP,Egyptian Pound,Arabic,102000000,1001450,+20,.eg,Cairo
+ARE,United Arab Emirates,Asia,Western Asia,Arabian Peninsula,AED,UAE Dirham,Arabic,9890000,83600,+971,.ae,Abu Dhabi
+KWT,Kuwait,Asia,Western Asia,Arabian Peninsula,KWD,Kuwaiti Dinar,Arabic,4270000,17818,+965,.kw,Kuwait City
+QAT,Qatar,Asia,Western Asia,Arabian Peninsula,QAR,Qatari Riyal,Arabic,2880000,11586,+974,.qa,Doha
+OMN,Oman,Asia,Western Asia,Arabian Peninsula,OMR,Omani Rial,Arabic,5100000,309500,+968,.om,Muscat
+JOR,Jordan,Asia,Western Asia,Middle East,JOD,Jordanian Dinar,Arabic,10200000,89342,+962,.jo,Amman
+LBN,Lebanon,Asia,Western Asia,Middle East,LBP,Lebanese Pound,Arabic,6820000,10452,+961,.lb,Beirut
+GRC,Greece,Europe,Southern Europe,Mediterranean,EUR,Euro,Greek,10420000,131957,+30,.gr,Athens
+HRV,Croatia,Europe,Southern Europe,Mediterranean,EUR,Euro,Croatian,4100000,56594,+385,.hr,Zagreb
+SVN,Slovenia,Europe,Southern Europe,Mediterranean,EUR,Euro,Slovenian,2100000,20273,+386,.si,Ljubljana
+SVK,Slovakia,Europe,Eastern Europe,Central Europe,EUR,Euro,Slovak,5450000,49035,+421,.sk,Bratislava
+EST,Estonia,Europe,Northern Europe,Baltic Region,EUR,Euro,Estonian,1330000,45228,+372,.ee,Tallinn
+LVA,Latvia,Europe,Northern Europe,Baltic Region,EUR,Euro,Latvian,1900000,64589,+371,.lv,Riga
+LTU,Lithuania,Europe,Northern Europe,Baltic Region,EUR,Euro,Lithuanian,2790000,65300,+370,.lt,Vilnius
+ROU,Romania,Europe,Eastern Europe,Central Europe,RON,Romanian Leu,Romanian,19200000,238391,+40,.ro,Bucharest
+BGR,Bulgaria,Europe,Eastern Europe,Balkan Peninsula,BGN,Bulgarian Lev,Bulgarian,6950000,110879,+359,.bg,Sofia
+SRB,Serbia,Europe,Eastern Europe,Balkan Peninsula,RSD,Serbian Dinar,Serbian,6900000,77474,+381,.rs,Belgrade
+BLR,Belarus,Europe,Eastern Europe,Eastern Europe,BYR,Belarusian Ruble,Belarusian,9450000,207600,+375,.by,Minsk
+UKR,Ukraine,Europe,Eastern Europe,Eastern Europe,UAH,Ukrainian Hryvnia,Ukrainian,44100000,603500,+380,.ua,Kyiv
+IDN,Indonesia,Asia,Southeastern Asia,Malay Archipelago,IDR,Indonesian Rupiah,Indonesian,273000000,1904569,+62,.id,Jakarta
+MYS,Malaysia,Asia,Southeastern Asia,Malay Peninsula,MYR,Malaysian Ringgit,Malay,32700000,329847,+60,.my,Kuala Lumpur
+SGP,Singapore,Asia,Southeastern Asia,Singapore,SGD,Singapore Dollar,English,5850000,728,+65,.sg,Singapore
+THA,Thailand,Asia,Southeastern Asia,Indochina,THB,Thai Baht,Thai,69800000,513120,+66,.th,Bangkok
+VNM,Vietnam,Asia,Southeastern Asia,Indochina,VND,Vietnamese Dong,Vietnamese,97300000,331212,+84,.vn,Hanoi
+PHL,Philippines,Asia,Southeastern Asia,Malay Archipelago,PHP,Philippine Peso,Filipino,109000000,300000,+63,.ph,Manila
+LKA,Sri Lanka,Asia,Southern Asia,Indian Subcontinent,LKR,Sri Lankan Rupee,Sinhala/Tamil,21400000,65610,+94,.lk,Sri Jayawardenepura Kotte
+PAK,Pakistan,Asia,Southern Asia,Indian Subcontinent,PKR,Pakistani Rupee,Urdu,220000000,881913,+92,.pk,Islamabad
+BGD,Bangladesh,Asia,Southern Asia,Indian Subcontinent,BDT,Bangladeshi Taka,Bengali,164000000,147570,+880,.bd,Dhaka
+KEN,Kenya,Africa,Eastern Africa,East Africa,KES,Kenyan Shilling,Swahili/English,53700000,580367,+254,.ke,Nairobi
+ETH,Ethiopia,Africa,Eastern Africa,Horn of Africa,ETB,Ethiopian Birr,Amharic,114000000,1104300,+251,.et,Addis Ababa
+DZA,Algeria,Africa,Northern Africa,Maghreb,DZD,Algerian Dinar,Arabic/Berber,43800000,2381741,+213,.dz,Algiers
+LUX,Luxembourg,Europe,Western Europe,Western Europe,EUR,Euro,Luxembourgish,626000,2586,+352,.lu,Luxembourg City
+MLT,Malta,Europe,Southern Europe,Mediterranean,EUR,Euro,Maltese/English,514000,316,+356,.mt,Valletta
+CYP,Cyprus,Europe,Southern Europe,Mediterranean,EUR,Euro,Greek/Turkish,875000,9251,+357,.cy,Nicosia
+ISL,Iceland,Europe,Northern Europe,Nordic Countries,ISK,Icelandic Króna,Icelandic,366000,103000,+354,.is,Reykjavik
+KEN,Kenya,Africa,Eastern Africa,East Africa,KES,Kenyan Shilling,Swahili/English,53700000,580367,+254,.ke,Nairobi
+CPV,Cape Verde,Africa,Western Africa,Macaronesia,CVE,Cape Verdean Escudo,Portuguese,555000,4033,+238,.cv,Praia
+SEN,Senegal,Africa,Western Africa,West Africa,XOF,West African CFA Franc,French,16700000,196722,+221,.sn,Dakar
+GEO,Georgia,Asia,Western Asia,Caucasus,GEL,Georgian Lari,Georgian,3980000,69700,+995,.ge,Tbilisi
+AZE,Azerbaijan,Asia,Western Asia,Caucasus,AZN,Azerbaijani Manat,Azerbaijani,10000000,86600,+994,.az,Baku
+ARM,Armenia,Asia,Western Asia,Caucasus,AMD,Armenian Dram,Armenian,2960000,29743,+374,.am,Yerevan
+KAZ,Kazakhstan,Asia,Central Asia,Central Asia,KZT,Kazakhstani Tenge,Kazakh,18700000,2724900,+7,.kz,Nur-Sultan
+UZB,Uzbekistan,Asia,Central Asia,Central Asia,UZS,Uzbekistani Som,Uzbek,33400000,447400,+998,.uz,Tashkent
